@@ -6,12 +6,12 @@ import 'package:provider/provider.dart';
 typedef OnPressed = void Function();
 
 class ThemeBtn extends StatelessWidget {
-  bool isSelected;
-  IconData selectedIcon;
-  IconData unSelectedIcon;
-  OnPressed onPressed;
+  final bool isSelected;
+  final IconData selectedIcon;
+  final IconData unSelectedIcon;
+  final OnPressed onPressed;
 
-  ThemeBtn({
+  const ThemeBtn({
     super.key,
     required this.selectedIcon,
     required this.unSelectedIcon,
@@ -28,6 +28,7 @@ class ThemeBtn extends StatelessWidget {
       style: ElevatedButton.styleFrom(
         overlayColor: AppColors.transparent,
         splashFactory: NoSplash.splashFactory,
+        shadowColor: AppColors.transparent,
         backgroundColor: isSelected
             ? Theme.of(context).primaryColor
             : Theme.of(context).cardColor,

@@ -4,10 +4,10 @@ import 'package:flutter/material.dart';
 typedef OnTap = void Function();
 
 class TextButtonWidget extends StatelessWidget {
-  String text;
-  OnTap onTap;
+  final String text;
+  final OnTap onTap;
 
-  TextButtonWidget({super.key, required this.text, required this.onTap});
+  const TextButtonWidget({super.key, required this.text, required this.onTap});
 
   @override
   Widget build(BuildContext context) {

@@ -1,7 +1,6 @@
 import 'package:evently_app/providers/theme_provider.dart';
 import 'package:evently_app/providers/user_provider.dart';
 import 'package:evently_app/ui/home/tabs/profile_tab/widgets/tile_list_widget.dart';
-import 'package:evently_app/utils/app_assets.dart';
 import 'package:evently_app/utils/app_colors.dart';
 import 'package:evently_app/utils/app_routes.dart';
 import 'package:evently_app/utils/dialog_utils.dart';
@@ -33,9 +32,18 @@ class _ProfileTabState extends State<ProfileTab> {
       child: Column(
         spacing: context.height * 0.018,
         children: [
-          CircleAvatar(
-            radius: 50,
-            backgroundImage: AssetImage(AppAssets.profileImage),
+          Container(
+            width: 80,
+            height: 80,
+            decoration: BoxDecoration(
+              color: Theme.of(context).cardColor,
+              shape: BoxShape.circle,
+            ),
+            child: Icon(
+              Icons.person,
+              size: 35,
+              color: Theme.of(context).primaryColor,
+            ),
           ),
           Column(
             spacing: context.height * 0.006,

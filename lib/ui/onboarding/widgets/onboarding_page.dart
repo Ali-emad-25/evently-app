@@ -7,14 +7,14 @@ import 'package:provider/provider.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
 class OnboardingPage extends StatelessWidget {
-  String imageLight;
-  String imageDark;
-  String title;
-  String description;
-  int count;
-  PageController controller;
+  final String imageLight;
+  final String imageDark;
+  final String title;
+  final String description;
+  final int count;
+  final PageController controller;
 
-  OnboardingPage({
+  const OnboardingPage({
     super.key,
     required this.imageLight,
     required this.imageDark,

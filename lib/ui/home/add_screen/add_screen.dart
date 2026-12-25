@@ -16,7 +16,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 class AddScreen extends StatefulWidget {
-  AddScreen({super.key});
+  const AddScreen({super.key});
 
   @override
   State<AddScreen> createState() => _AddScreenState();

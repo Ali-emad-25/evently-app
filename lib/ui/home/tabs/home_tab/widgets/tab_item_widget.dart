@@ -3,11 +3,11 @@ import 'package:evently_app/utils/size_utils.dart';
 import 'package:flutter/material.dart';
 
 class TabItemWidget extends StatelessWidget {
-  String eventName;
-  String icon;
-  bool isSelected;
+  final String eventName;
+  final String icon;
+  final bool isSelected;
 
-  TabItemWidget({
+  const TabItemWidget({
     super.key,
     required this.icon,
     required this.eventName,

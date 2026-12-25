@@ -9,7 +9,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 class FavoriteTab extends StatefulWidget {
-  FavoriteTab({super.key});
+  const FavoriteTab({super.key});
 
   @override
   State<FavoriteTab> createState() => _FavoriteTabState();

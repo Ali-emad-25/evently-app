@@ -11,10 +11,10 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 class EventItem extends StatelessWidget {
-  Event event;
-  bool isLastItem;
+  final Event event;
+  final bool isLastItem;
 
-  EventItem({super.key, required this.event, required this.isLastItem});
+  const EventItem({super.key, required this.event, required this.isLastItem});
 
   @override
   Widget build(BuildContext context) {
