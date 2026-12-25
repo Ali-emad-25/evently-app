@@ -21,16 +21,13 @@ import 'package:provider/provider.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-
   await EasyLocalization.ensureInitialized();
 
   final themeProvider = ThemeProvider();
   await themeProvider.loadTheme();
 
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
-
   final userProvider = UserProvider();
-
   String initialRoute = AppRoutes.startRouteName;
 
   final firebaseUser = FirebaseAuth.instance.currentUser;

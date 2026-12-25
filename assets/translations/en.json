@@ -80,5 +80,9 @@
   "update_event_btn": "Update Event",
   "No_favorite": "No favorite events found yet.",
   "no_events": "No Events Found Yet.",
-  "not_found_search": "No events match your search."
+  "not_found_search": "No events match your search.",
+  "reset_email_sent": "Password reset link has been sent to your email.",
+  "invalid_email": "Please enter a valid email address.",
+  "too_many_requests": "Too many attempts. Please try again later.",
+  "something_went_wrong": "Something went wrong. Please try again."
 }

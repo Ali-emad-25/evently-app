@@ -19,6 +19,7 @@ class GoogleBtn extends StatelessWidget {
       style: ElevatedButton.styleFrom(
         splashFactory: NoSplash.splashFactory,
         overlayColor: AppColors.transparent,
+        shadowColor: AppColors.transparent,
         padding: EdgeInsets.symmetric(vertical: context.height * 0.012),
         backgroundColor: Theme.of(context).cardColor,
         side: BorderSide(color: Theme.of(context).dividerColor, width: 1),

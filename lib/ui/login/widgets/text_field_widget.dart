@@ -6,17 +6,17 @@ typedef OnValidator = String? Function(String?)?;
 typedef OnChanged = void Function(String)?;
 
 class TextFieldWidget extends StatefulWidget {
-  String hintText;
-  int? maxLines;
-  Widget? prefixIcon;
-  Widget? suffixIcon;
-  bool isPasswordField;
-  TextInputType textInputType;
-  TextEditingController? controller;
-  OnValidator? validator;
-  OnChanged? onChanged;
+  final String hintText;
+  final int? maxLines;
+  final Widget? prefixIcon;
+  final Widget? suffixIcon;
+  final bool isPasswordField;
+  final TextInputType textInputType;
+  final TextEditingController? controller;
+  final OnValidator? validator;
+  final OnChanged? onChanged;
 
-  TextFieldWidget({
+  const TextFieldWidget({
     super.key,
     required this.hintText,
     this.prefixIcon,

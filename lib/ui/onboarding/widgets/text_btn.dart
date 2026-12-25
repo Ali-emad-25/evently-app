@@ -6,11 +6,11 @@ import 'package:flutter/material.dart';
 typedef OnPressed = void Function();
 
 class TextBtn extends StatelessWidget {
-  bool isSelected;
-  String text;
-  OnPressed onPressed;
+  final bool isSelected;
+  final String text;
+  final OnPressed onPressed;
 
-  TextBtn({
+  const TextBtn({
     super.key,
     required this.text,
     required this.isSelected,
@@ -24,6 +24,7 @@ class TextBtn extends StatelessWidget {
       style: ElevatedButton.styleFrom(
         overlayColor: AppColors.transparent,
         splashFactory: NoSplash.splashFactory,
+        shadowColor: AppColors.transparent,
         backgroundColor: isSelected
             ? Theme.of(context).primaryColor
             : Theme.of(context).cardColor,

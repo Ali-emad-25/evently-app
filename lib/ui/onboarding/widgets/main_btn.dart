@@ -6,10 +6,10 @@ import 'package:flutter/material.dart';
 typedef OnPressed = void Function();
 
 class MainBtn extends StatelessWidget {
-  String text;
-  OnPressed onPressed;
+  final String text;
+  final OnPressed onPressed;
 
-  MainBtn({super.key, required this.text, required this.onPressed});
+  const MainBtn({super.key, required this.text, required this.onPressed});
 
   @override
   Widget build(BuildContext context) {

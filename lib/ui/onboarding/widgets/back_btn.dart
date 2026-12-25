@@ -19,9 +19,9 @@ class BackBtn extends StatelessWidget {
       child: Container(
         margin: EdgeInsets.symmetric(
           vertical: context.height * 0.012,
-          horizontal: context.width * 0.043,
+          horizontal: context.width * 0.038,
         ),
-        padding: EdgeInsets.symmetric(horizontal: context.width * 0.021),
+        padding: EdgeInsets.symmetric(horizontal: context.width * 0.027),
         decoration: BoxDecoration(
           color: Theme.of(context).cardColor,
           border: Border.all(color: Theme.of(context).dividerColor, width: 1),
